@@ -1425,8 +1425,34 @@ http://92ab73da.rossteleccom.net/iptv/49PFYMAEQPZEG5/10027/index.m3u8
 http://92ab73da.rossteleccom.net/iptv/49PFYMAEQPZEG5/10016/index.m3u8
 #EXTINF:-1 group-title="☺ СПОРТ", БОКС ТВ
 http://158.101.222.193:88/georgia_play.php?id=boxtv
-#EXTINF:-1 group-title="☺ СПОРТ", VIJU+ SPORT
-http://158.101.222.193:88/georgia_play.php?id=viasatsport
+
+#EXTINF:-1 group-title="☺ СПОРТ",viju+ Sport
+http://tv.ttk.mx:9187
+#EXTINF:-1 group-title="☺ СПОРТ",МАТЧ HD
+http://tv.ttk.mx:9094
+#EXTINF:-1 group-title="☺ СПОРТ",Матч ТВ
+http://tv.ttk.mx:9002
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ Арена
+http://tv.ttk.mx:9153
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ Страна
+http://tv.ttk.mx:9154
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ Игра
+http://tv.ttk.mx:9152
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ БОЕЦ
+http://tv.ttk.mx:9107
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ ФУТБОЛ 1 HD
+http://tv.ttk.mx:9114
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ футбол 1
+http://tv.ttk.mx:9108
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ ФУТБОЛ 2 HD
+http://tv.ttk.mx:9111
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ Футбол 3
+http://tv.ttk.mx:9112
+#EXTINF:-1 group-title="☺ СПОРТ",SPORT!+ ФУТБОЛ 3 HD
+http://tv.ttk.mx:9116
+#EXTINF:-1 group-title="☺ СПОРТ",Футбол
+http://tv.ttk.mx:9065
+
 #EXTINF:-1 group-title="☺ СПОРТ", KHL
 https://stream8.cinerama.uz/1422/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="☺ СПОРТ", MMA TV
@@ -1625,6 +1651,7 @@ http://176.122.99.7:7000/ch0079/video.m3u8
 http://176.122.99.7:7000/ch0087/video.m3u8
 #EXTINF:-1 group-title="☺ УКРАЇНА", HISTORY 2
 http://176.122.99.7:7000/ch0257/video.m3u8
+
 #EXTINF:-1 group-title="☺ СИРИУС", ПЕРВЫЙ КАНАЛ
 http://31.131.141.195:8000/play/1010/index.m3u8
 #EXTINF:-1 group-title="☺ СИРИУС", РЕН ТВ
@@ -1667,160 +1694,7 @@ http://31.131.141.195:8000/play/2100/index.m3u8
 http://31.131.141.195:8000/play/1080/index.m3u8
 #EXTINF:-1 group-title="☺ СИРИУС", МАТЧ ТВ
 http://31.131.141.195:8000/play/1030/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ДОКТОР ДОСТОЕВСКИЙ
-https://fl1001.bozztv.com/ushba3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", STAR MEDIA
-https://fl1001.bozztv.com/ushba4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", УКРАИНА
-https://fl1001.bozztv.com/ushba5/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ВОЕННЫЙ
-https://fl1001.bozztv.com/ushba16/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ЕРАЛАШ
-https://fl1001.bozztv.com/ushba8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ПРИКОЛЫ 1
-https://fl1001.bozztv.com/ushba11/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ПРИКОЛЫ 2
-https://fl1001.bozztv.com/ushba20/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ШОУ БЕННИ ХИЛЛА
-https://fl1001.bozztv.com/ushba62/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МИСТЕР БИН
-https://fl1001.bozztv.com/ushba45/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ДОКУМЕНТАЛКА 1
-https://fl1001.bozztv.com/ushba28/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ДОКУМЕНТАЛКА 2
-https://fl1001.bozztv.com/ushba29/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ДОКУМЕНТАЛКА 3
-https://fl1001.bozztv.com/ushba38/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ТАНЦЫ 1
-https://fl1001.bozztv.com/ushba17/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ТАНЦЫ 2
-https://fl1001.bozztv.com/ushba15/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ТАНЦЫ 3
-https://fl1001.bozztv.com/ushba56/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ТИК ТОК
-https://fl1001.bozztv.com/ushba61/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", GAMEPLAY
-https://fl1001.bozztv.com/ushba31/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", GAMEPLAY ТРЕЙЛЕРЫ
-https://fl1001.bozztv.com/ushba44/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", СПОРТ
-https://fl1001.bozztv.com/ushba46/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", ОВЕРТАЙМ
-https://fl1001.bozztv.com/ushba55/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 1
-https://fl1001.bozztv.com/ushba13/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 2
-https://fl1001.bozztv.com/ushba14/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 3
-https://fl1001.bozztv.com/ushba24/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 4
-https://fl1001.bozztv.com/ushba26/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 5
-https://fl1001.bozztv.com/ushba-films-b/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 6
-https://fl1001.bozztv.com/ushba-films-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 7
-https://fl1001.bozztv.com/ushba-films-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 8
-https://fl1001.bozztv.com/ushba-films-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 9
-https://fl1001.bozztv.com/ushba-films-f/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 10
-https://fl1001.bozztv.com/ushba-films-g/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 11
-https://fl1001.bozztv.com/ushba-films-h/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 12
-https://fl1001.bozztv.com/ushba-films-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 13
-https://fl1001.bozztv.com/ushba-films-j/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 14
-https://fl1001.bozztv.com/ushba-films-m/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 15
-https://fl1001.bozztv.com/ushba-films-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 16
-https://fl1001.bozztv.com/ushba-films-t/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 17
-https://fl1001.bozztv.com/ushba-films-yz/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 18
-https://fl1001.bozztv.com/ushba-films-n/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 19
-https://fl1001.bozztv.com/ushba-films-qr/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 20
-https://fl1001.bozztv.com/ushba-films-uv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 21
-https://fl1001.bozztv.com/ushba-films-o/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 22
-https://fl1001.bozztv.com/ushba-films-s/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 23
-https://fl1001.bozztv.com/ushba-films-w/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 24
-https://fl1001.bozztv.com/ushba-rfilrms-0/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 25
-https://fl1001.bozztv.com/ushba-rfilrms-a/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 26
-https://fl1001.bozztv.com/ushba-rfilrms-b/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 27
-https://fl1001.bozztv.com/ushba-rfilrms-c/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 28
-https://fl1001.bozztv.com/ushba-rfilrms-d/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 29
-https://fl1001.bozztv.com/ushba-rfilrms-e/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 30
-https://fl1001.bozztv.com/ushba-rfilrms-g/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 31
-https://fl1001.bozztv.com/ushba-rfilrms-i/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 32
-https://fl1001.bozztv.com/ushba-rfilrms-k/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 33
-https://fl1001.bozztv.com/ushba-rfilrms-p/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 34
-https://fl1001.bozztv.com/ushba-rfilrms-v/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 35
-https://fl1001.bozztv.com/ushba-rfilrms-z/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 36
-https://fl1001.bozztv.com/ushba64/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", КИНОЗАЛЫ 37
-https://fl1001.bozztv.com/ushba65/index.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", RETROVISION
-https://fl1001.bozztv.com/ushba-rvision/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", RETROVISION MOTOR
-https://fl1001.bozztv.com/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", RETROVISION КИНОПАНОРАМА
-https://fl1001.bozztv.com/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", RETROVISION MOVIES
-https://fl1001.bozztv.com/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", RETROVISION CLASSIC
-https://fl1001.bozztv.com/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 1
-https://fl1001.bozztv.com/ushba-t1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 2
-https://fl1001.bozztv.com/ushba-t2/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 3
-https://fl1001.bozztv.com/ushba-t3/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 4
-https://fl1001.bozztv.com/ushba-t4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 5
-https://fl1001.bozztv.com/ushba63/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 5
-https://fl1001.bozztv.com/ushba-monj/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МУЗЫКА 6
-https://fl1001.bozztv.com/ushba-mafia/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", KPOP PLAY TV
-https://fl1001.bozztv.com/ushba-m4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 1
-https://fl1001.bozztv.com/ushba-t8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 2
-https://fl1001.bozztv.com/ushba-m6/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 3
-https://fl1001.bozztv.com/ushba-m7/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 4
-https://fl1001.bozztv.com/ushba-m8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 5
-https://fl1001.bozztv.com/ushba-m9/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", МОДА 6
-https://fl1001.bozztv.com/ushba-m1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ USBA TV", FASHION CHANNEL
-https://fl1001.bozztv.com/ushba19/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 group-title="☺ RELAX", DELUXE LOUNGE HD
 https://d46c0ebf9ef94053848fdd7b1f2f6b90.mediatailor.eu-central-1.amazonaws.com/v1/master/81bfcafb76f9c947b24574657a9ce7fe14ad75c0/live-prod/9a087b26-8be4-11eb-a7de-bacfe1f83627/0/master.m3u8?country=DE&optout=0&uid=749544ec3d9a45d48c600d03cac91dfd&vendor=philips
 #EXTINF:-1 group-title="☺ RELAX", BETTER LIFE NATURE CHANNEL
@@ -1961,896 +1835,88 @@ http://31.43.48.248:7000/ch345/video.m3u8
 http://31.43.48.248:7000/ch347/video.m3u8
 #EXTINF:-1 group-title="☺ RELAX", НІЧ
 http://31.43.48.248:7000/ch349/video.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", БЕЛАРУСЬ 24
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_w1008231497_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", СТВ
-https://edge53.dc.beltelecom.by/ctv/_definst_/ctv.stream/chunklist_w1093126388.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ПЕРВЫЙ ИНФОРМАЦИОННЫЙ HD
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w868240704_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", БЕЛАРУСЬ 1 HD
-https://edge55.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_w_b1460000_sleng.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", БЕЛАРУСЬ 2 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", БЕЛАРУСЬ 3 HD
-https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_w1684528521_b5160000_sleng.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ОНТ HD
-https://edge53.dc.beltelecom.by/ont/_definst_/ont/chunklist_w741300442.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", СФЕРА ТВ
-https://cdn10.live-tv.cloud/sferarv/sferarv-abr/sferarv/720p/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ОСН
-https://osnmedia.servicecdn.ru/streams/17603_88089/1080n/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ДОЖДЬ HD
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", НАСТОЯЩЕЕ ВРЕМЯ
-https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ТСВ
-https://iptv-hls.idc.md/hls/2/live1.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ТВ7+
-https://tv7plus.com/hls/tv7_site.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", НТК ТВ
-https://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", МТМ
-https://stream.ztv.zp.ua/hls/live.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ДНЕПР ТВ
-https://vcdn1.produck.company/out/ngrp:dtv_all/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", НАДИЯ
-http://nadiya.home-net.com.ua/mob/mystream.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ОРБIТА
-http://ftp.orbita.dn.ua/hls/orbita.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", АБАЗА ТВ
-https://public.apsny.camera/tv_abaza_tv_to_site/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", ТВА
-https://hls.cdn.ua/tva.ua_live/livestream/chunklist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", SOCHI LIVE HD
-http://serv30.vintera.tv:8081/sochi/sochi_stream/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", СВАРОЖИЧИ
-http://svarozhichi.cdn-04.cosmonova.net.ua/mobile-app/main/svarozhichi/master.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", BRODILO TV
-https://brodilo.tv/brodilotv.m3u
-#EXTINF:-1 group-title="☺ С САЙТОВ", КТК
-https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", TBN BALTIA
-http://dc.tbnbaltia.eu:8088/dvr/tracks-v1a1/rewind-21600.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", НЕБЕСА ТВ7
-https://vod.tv7.fi/tv7-ru/_definst_/smil:tv7-ru.smil/chunklist_w802965519_b946000_slru.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ", THIS IS BULGARIA HD
-https://streamer103.neterra.tv/thisisbulgaria/thisisbulgaria_HD.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ КАНАЛ ЕВРАЗИЯ
-https://1tvkz-stream.daitsuna.net/1tvkz/1tvkz/1tvkz/1tvkz_720/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ КАНАЛ HD
-https://edge4.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ КАНАЛ (+4)
-http://edge4.1internet.tv/dash-live12/streams/1tv-orbit-plus-4/1tv-orbit-plus-4.mpd
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НЕИЗВЕСТНАЯ РОССИЯ
-https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+1)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/1/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+2)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/2/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+3)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/3/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+4)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+5)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/5/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+6)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/6/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+7)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/7/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+8)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/8/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 1 (+9)
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/9/russia1-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОССИЯ К
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ HD
-https://cdn.ntv.ru/ntv-msk_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ HD
-https://cdn.ntv.ru/ntv0_hd/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ +1
-https://cdn.ntv.ru/ntv1/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ +2
-https://cdn.ntv.ru/ntv2/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ +4
-https://cdn.ntv.ru/ntv4/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ +7
-https://cdn.ntv.ru/ntv7/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ ХИТ
-https://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ СЕРИАЛ
-https://cdn.ntv.ru/th_serial/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ ПРАВО
-https://cdn.ntv.ru/th_pravo/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТВ СТИЛЬ
-https://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БОЛЬШАЯ АЗИЯ
-https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КАВКАЗ 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЗАПАД 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ВОСТОК 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СИБИРЬ 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БАШКОРТОСТАН 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", УРАЛ 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НИЖНИЙ НОВГОРОД 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КРАСНОДАР
-https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АРКТИКА 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", 360°
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", 360° НОВОСТИ
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТОЛК
-https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СМОТРИМ МЕЛОДРАМЫ
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЧЕСТНЫЙ ДЕТЕКТИВ
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СМОТРИМ ДЕТЯМ
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-06.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СМОТРИМ ТАЙНЫ
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-07.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТЕЛ+ АСТРАХАНЬ
-https://streaming.astrakhan.ru/telplushd/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ВОЛЖСКИЙ ПЛЮС FHD
-http://flussonic.powernet.com.ru:8080/volplus/index.fmp4.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТАМЫР
-https://bsttv.bonus-tv.ru/cdn/tamyr/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БСТ
-https://bsttv.bonus-tv.ru/cdn/bst/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КУРАЙ TV
-https://bsttv.bonus-tv.ru/cdn/kurai/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", САЛЯМ
-http://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БСТ 24
-https://bst.bratsk.ru/hls/bst2/sd/stream.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЗВЕЗДА
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЗВЕЗДА ПЛЮС
-http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist_hdlow.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", JUST TV
-https://fenixstream2.online/memfs/0ac46a4f-71ea-4bf7-bb62-312df327b6c8.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТИВИКОМ
-https://stream.trafjam.ru/tvcom/studio/tracks-v1a1/rewind-43200.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", 12 КАНАЛ (ОМСК)
-https://12channel.bonus-tv.ru/cdn/12channel/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТРК 555 HD
-http://trk555.tv:8888/live
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ОСЕТИЯ-ИРЫСТОН
-https://catchup.videoline.ru/iriston/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РАМЕНСКОЕ ТВ
-https://e10-ll.facecast.net/rtv/0.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ ТУРИСТИЧЕСКИЙ
-https://stream.ms-rostov.ru/tourist1srt/srt/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БЕЛГОРОД 24
-https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", С1 СУРГУТ 86
-https://sitv.ru/hls/s86512.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТВК (КРАСНОЯРСК)
-https://air.tvk6.ru/tvk24/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", UNIVER TV HD
-https://cdn.universmotri.ru/live/smil:univer.smil/chunklist_w911267907_b3628000_slru.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МИЛЛЕТ
-http://live.trkmillet.ru/millet/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", TV BRICS
-http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РБК
-http://online.video.rbc.ru/online2/rbctv_1080p/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ВЕКТОР 24
-https://136723.edgevideo.ru/streams/136723_657205/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", С1 СУРГУТ HD
-https://sitv.ru/vgtrk/stv.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЭХО ТВ 24
-http://stream.novouralsk-news.ru/echotv24/echotv24-576p.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БАЙКАЛ УНИВЕР ТВ
-https://stream01.bgu.ru/1/1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТОСНО ТВ
-https://tosnotv.ru/hlsshare/video.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЮГРА
-https://live-ugratv.cdnvideo.ru/ugratv/ugratv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТОЛК
-https://live-tolknews.cdnvideo.ru/tolknews/stream/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КРАСНОДАР HD
-https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АЛАНИЯ 24
-https://hls-alaniatv.cdnvideo.ru/alaniatv/alania1/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ИСТОКИ ОРЁЛ
-http://istoki.tv:1935/live/efir-istoki.stream/chunklist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РОДНОЙ КАНАЛ HD
-https://n1.slavmir.tv/live/slavmir/chunklist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТРОТЕК
-http://trotek.keenetic.pro/play.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ ЯРОСЛАВСКИЙ
-https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СВОЁ ТВ
-https://svoetv.mediacdn.ru/cdn/svoetv/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АРХЫЗ 24
-http://live.mediacdn.ru/sr1/arhis24/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СЕВЕР
-https://live2.mediacdn.ru/sr1/sever/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", БЕЛРОС
-https://live3.mediacdn.ru/sr1/tro/playlist_1.5M.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РАДОСТЬ МОЯ
-https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТК ИНГУШЕТИЯ
-https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РГВК ДАГЕСТАН
-https://dagestan.mediacdn.ru/cdn/dagestan/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТАВРИЯ ТВ
-https://tavr.mediacdn.ru/cdn/tavria/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТБН
-https://5f05e059699ae.streamlock.net/WEB_TBN/ngrp:TBN.stream-adaptive/chunklist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ГРОЗНЫЙ
-https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", 360°
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/0.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", 360 НОВОСТИ
-https://edge-tv-ll.facecast.io/evacoder_hls_hi/UBZfFgtKB1JwTwoDERNQVGGs/0.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АЛМАЗНЫЙ КРАЙ
-https://stream.almaz-media.tv:8080/hls/720.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ ТУЛЬСКИЙ
-http://5.164.24.83/tula/1tv_hi/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТВЕРСКОЙ ПРОСПЕКТ РЕГИОН
-http://stream.fastlnk.ru:88/Tverskojj_prospekt/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЩЕЛКОВСКОЕ ТВ
-http://stream0.tv41.ru/live.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТЕЛЕДОМ ТВ HD
-https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КРАСНАЯ ЛИНИЯ
-https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МТВ(ВОЛГОГРАД)
-https://hls-volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НВК САХА HD
-https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЕВРАЗИЯ ОРСК
-https://live2-orsk.cdnvideo.ru/orsk-infochhd/infochhd/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АИСТ ТВ
-https://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", АСТРАХАНЬ 24
-https://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТЮМЕНСКОЕ ВРЕМЯ
-https://hls-sibinformburo.cdnvideo.ru/sibinformburo/sibinformburo.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МОРДОВИЯ 24
-https://live-mordovia24.cdnvideo.ru/mordovia24/streamtr/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТМ HD
-http://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТС HD
-https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/chunklist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НИКА ТВ
-https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МИР PREMIUM HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МИР 24 HD
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТВЦ
-https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КРИК-ТВ
-http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ННТВ
-http://live-nntv2.cdnvideo.ru/nntv2/cfd99gu0ai_nntv_tv/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НТМ
-https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", РЖД ТВ
-https://hls-tva.cdnvideo.ru/tva/tvahd.sdp/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МУЗСОЮЗ
-https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", TV ГУБЕРНИЯ
-https://s68149.cdn.ngenix.net/s68149-media-origin/lvs/tvgub/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СМАЙЛИК ТВ
-https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", НАШ ДОМ
-http://85.234.33.63/stream/c11.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ПЕРВЫЙ КАНАЛ ЕВРАЗИЯ
-https://1tvkz-stream.daitsuna.net/1tvkz/1tvkz/1tvkz/1tvkz_720/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ХУЗУР ТВ
-https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ХАБАР 24
-https://24kz-srt.cdnvideo.ru/24kzsrt/24kzsrt/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", МАРИУПОЛЬ 24
-https://hls.cis.itvru.ru/hls/mariupol24/index.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", КРЫМ 24
-https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ЛЕГЕНДАРНЫЙ 24
-https://sevas.1tvcrimea.ru/legendarniy24.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", СИМФЕРОПОЛЬ 24
-https://simf.1tvcrimea.ru/simferopol24.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", QAZAQSTAN
-https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/qazaqstantv/qazaqstantv_720/chunks.m3u8
-#EXTINF:-1 group-title="☺ С САЙТОВ (VPN)", ТЕЛЕКАНАЛ ГИС САМАРА
-https://tvsamaragis.tk/new/new/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", РЕН ТВ
-http://95.47.156.60:8000/play/11/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", РОССИЯ К
-http://95.47.156.60:8000/play/6/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ТНТ
-http://95.47.156.60:8000/play/19/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", НТВ
-http://95.47.156.60:8000/play/4/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ПЯТЫЙ КАНАЛ
-http://95.47.156.60:8000/play/5/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ART-ТВ
-http://95.47.156.60:8000/play/a011/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", АРХЫЗ 24
-http://95.47.156.60:8000/play/a00w/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ДОМАШНИЙ
-http://95.47.156.60:8000/play/14/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ЗВЕЗДА
-http://95.47.156.60:8000/play/17/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", МИР
-http://95.47.156.60:8000/play/18/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ММТВ
-http://95.47.156.60:8000/play/a014/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ПРНК
-http://95.47.156.60:8000/play/a013/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ПЯТНИЦА
-http://95.47.156.60:8000/play/16/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", РЕЗОНАНС ТВ
-http://95.47.156.60:8000/play/a015/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", СТС
-http://95.47.156.60:8000/play/13/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", СВОЁ ТВ
-http://95.47.156.60:8000/play/21/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", СПАС
-http://95.47.156.60:8000/play/12/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ТБВ
-http://95.47.156.60:8000/play/a012/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ТВЦ
-http://95.47.156.60:8000/play/10/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", ТВ3
-http://95.47.156.60:8000/play/15/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", КАРУСЕЛЬ
-http://95.47.156.60:8000/play/8/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", МУЗТВ
-http://95.47.156.60:8000/play/20/index.m3u8
-#EXTINF:-1 group-title="☺ IP PETROSYAN (VPN)", МАТЧ ТВ
-http://95.47.156.60:8000/play/3/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", Первый
-http://cdn.kubteltv.workers.dev/?ID=1
-#EXTINF:-1 group-title="☺ RUSTV", Россия 1
-http://cdn.kubteltv.workers.dev/?ID=2
-#EXTINF:-1 group-title="☺ RUSTV", НТВ
-http://cdn.kubteltv.workers.dev/?ID=4
-#EXTINF:-1 group-title="☺ RUSTV", Пятый канал
-http://cdn.kubteltv.workers.dev/?ID=5
-#EXTINF:-1 group-title="☺ RUSTV", Россия 24
-http://cdn.kubteltv.workers.dev/?ID=7
-#EXTINF:-1 group-title="☺ RUSTV", ОТР
-http://cdn.kubteltv.workers.dev/?ID=9
-#EXTINF:-1 group-title="☺ RUSTV", ТВЦ
-http://cdn.kubteltv.workers.dev/?ID=10
-#EXTINF:-1 group-title="☺ RUSTV", РЕН ТВ
-http://cdn.kubteltv.workers.dev/?ID=11
-#EXTINF:-1 group-title="☺ RUSTV", СТС
-http://cdn.kubteltv.workers.dev/?ID=13
-#EXTINF:-1 group-title="☺ RUSTV", Домашний
-http://cdn.kubteltv.workers.dev/?ID=14
-#EXTINF:-1 group-title="☺ RUSTV", ТВ 3
-http://cdn.kubteltv.workers.dev/?ID=15
-#EXTINF:-1 group-title="☺ RUSTV", ТНТ
-http://cdn.kubteltv.workers.dev/?ID=19
-#EXTINF:-1 group-title="☺ RUSTV", ТНТ4
-http://cdn.kubteltv.workers.dev/?ID=32
-#EXTINF:-1 group-title="☺ RUSTV", RU.TV
-http://cdn.kubteltv.workers.dev/?ID=48
-#EXTINF:-1 group-title="☺ RUSTV", Пятница!
-http://cdn.kubteltv.workers.dev/?ID=16
-#EXTINF:-1 group-title="☺ RUSTV", Суббота!
-http://cdn.kubteltv.workers.dev/?ID=136
-#EXTINF:-1 group-title="☺ RUSTV", ЧЕ!
-http://cdn.kubteltv.workers.dev/?ID=24
-#EXTINF:-1 group-title="☺ RUSTV", Ю
-http://cdn.kubteltv.workers.dev/?ID=23
-#EXTINF:-1 group-title="☺ RUSTV", 2х2 HD
-http://cdn.kubteltv.workers.dev/?ID=31
-#EXTINF:-1 group-title="☺ RUSTV", Белгород 24
-http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", МИР БЕЛОГОРЬЯ HD
-https://tvbelgorod.ru:90/mirbelogorya/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЕРВЫЙ КАНАЛ
-http://194.8.128.38:8080/ort/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЕРВЫЙ КАНАЛ HD
-http://95.66.188.74/PerviyHD/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РОССИЯ 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/1080p.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЯТЫЙ КАНАЛ
-http://95.66.188.74/5kanal/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТВ ЦЕНТР
-http://2.57.217.85:8000/play/a09d/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТВ ЦЕНТР
-http://5.188.221.43:8080/play/tv-centr
-#EXTINF:-1 group-title="☺ RUSTV", РЕН ТВ
-http://185.46.16.239:8000/REN_TV
-#EXTINF:-1 group-title="☺ RUSTV", РЕН ТВ INT
-http://cdn4.skygo.mn/live/disk1/RenTV/HLSv3-FTA/RenTV.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ЧЕ
-http://95.66.188.74/Che/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЕРЕЦ
-https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЕРЕЦ INT.
-http://158.101.222.193:88/georgia_play.php?id=perec
-#EXTINF:-1 group-title="☺ RUSTV", PERETZ INTERNATIONAL
-https://cdn4.skygo.mn/live/disk1/Che/HLSv3-FTA/Che.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТНТ
-http://185.46.16.239:8000/TNT
-#EXTINF:-1 group-title="☺ RUSTV", ТНТ HD
-http://95.66.188.74/TNT_HD/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТНТ4 INT.
-https://cdn4.skygo.mn/live/disk1/TNT4/HLSv3-FTA/TNT4.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", TNT4 INTERNATIONAL+4
-https://cdn4.skygo.mn/live/disk1/TNT4/HLSv3-FTA/TNT4.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", TNT INTERNATIONAL
-https://cdn4.skygo.mn/live/disk1/THT/HLSv3-FTA/THT.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЯТНИЦА!
-https://vod.tuva.ru/friday/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПЯТНИЦА! INTERNATIONAL
-http://158.101.222.193:88/georgia_play.php?id=friday
-#EXTINF:-1 group-title="☺ RUSTV", ПЯТНИЦА
-http://5.188.221.43:8080/play/Pyatnica
-#EXTINF:-1 group-title="☺ RUSTV", СТС
-http://5.188.221.43:8080/play/sts
-#EXTINF:-1 group-title="☺ RUSTV", ДОМАШНИЙ
-http://5.188.221.43:8080/play/domashniy
-#EXTINF:-1 group-title="☺ RUSTV", STS INTERNATIONAL
-https://cdn4.skygo.mn/live/disk1/STS/HLSv3-FTA/STS.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", DOMASHNIY INTERNATIONAL
-https://cdn4.skygo.mn/live/disk1/Domashni/HLSv3-FTA/Domashni.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ЧЕ!
+
+#EXTINF:-1 group-title="☺ RUSTV1", Ю
+http://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", Ю
+http://tv.ttk.mx:9072
+#EXTINF:-1 group-title="☺ RUSTV1", ЧЕ
 http://5.188.221.43:8080/play/che
-#EXTINF:-1 group-title="☺ RUSTV", СТС HD
-http://95.66.188.74/CTC_HD/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", СТС INT.
-http://158.101.222.193:88/georgia_play.php?id=ctctv
-#EXTINF:-1 group-title="☺ RUSTV", ТВ3
-http://185.46.16.239:8000/TV3
-#EXTINF:-1 group-title="☺ RUSTV", ЦТВ
-http://178.212.71.253:8000/play/41/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", CTV.BY HD
-http://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ЗВЕЗДА
-http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ЗВЕЗДА HD
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", МИР
-http://185.46.16.239:8000/Mir
-#EXTINF:-1 group-title="☺ RUSTV", МИР
-http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РОССИЯ 24
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-sd/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", 360° НОВОСТИ HD
-http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ИЗВЕСТИЯ
-http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", КРИК ТВ
-http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", МИР 24 HD
-http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РБК
-http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", СТБ
-https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", CNN
-http://190.11.225.124:5000/live/cnn_hd/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", RTД HD
-http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ДОЖДЬ
-https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ИЗВЕСТИЯ
-http://hls-igi.cdnvideo.ru/igi/igi_sq/playlist.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ИЗВЕСТИЯ HD
-http://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РБК
-http://92.50.128.180/utv/1358/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РБК HD
-http://e8-online-video.rbc.ru/online2/rbctvhd_1080p/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", 8 КАНАЛ INTERNATIONAL
-http://v4.proofix.ru/8tv-europe/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ВРЕМЯ
-http://31.148.48.15/Vremya/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", КАЛЕЙДОСКОП ТВ
-http://tv.streams.baikal-telecom.net:8080/KaleidoskopTV/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", КВН ТВ
-http://158.101.222.193:88/georgia_play.php?id=kvntv
-#EXTINF:-1 group-title="☺ RUSTV", КРАСНАЯ ЛИНИЯ
-http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ОТКРЫТЫЙ МИР
-http://v4.proofix.ru/0mir/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПОЕХАЛИ!
-http://95.66.188.74/Poehali/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", 360
-http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v3a1/mono.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТВОЕ ТВ HD
-http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ТВОЕ ТВ ЮМОР HD
-http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", ПРОДВИЖЕНИЕ
-http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", Т24
-http://158.101.222.193:88/georgia_play.php?id=24techno
-#EXTINF:-1 group-title="☺ RUSTV", РОССИЯ КУЛЬТУРА
-http://185.46.16.239:8000/Rossiya_K
-#EXTINF:-1 group-title="☺ RUSTV", МОСКВА. ДОВЕРИЕ
-http://178.212.71.253:8000/play/53/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РОССИЯ КУЛЬТУРА HD
-http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", РЕТРО
-https://vod.splay.uz/live_splay/original/Retro/index.m3u8
-#EXTINF:-1 group-title="☺ RUSTV", NOSTALGY
-http://158.101.222.193:88/georgia_play.php?id=nostalgy
-#EXTINF:-1 group-title="☺ RUSTV", НОСТАЛЬГИЯ [R]
-http://31.148.48.15:80/Nostalgiya/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", НАЗАД В СССР
-http://kinowalk.hopto.org/backtotheussr_live
-#EXTINF:-1 group-title="☺ КІНО", МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
-http://hls127.freeott.top:8080/Mosfilm/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
-http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", ЧЕ
+http://tv.ttk.mx:9141
+#EXTINF:-1 group-title="☺ RUSTV1", ПЯТНИЦА
+http://31.131.141.195:8000/play/2060/index.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", ПЯТНИЦА!
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", ПЯТНИЦА!
+http://tv.ttk.mx:9015
+#EXTINF:-1 group-title="☺ RUSTV1", СТС
+https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1",СТС Love
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1",Суббота
+https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1",Домашний
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1",Домашний
+http://tv.ttk.mx:9013
+#EXTINF:-1 group-title="☺ RUSTV1",СТС 
+http://31.131.141.195:8000/play/2030/index.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1",СТС суб
+http://85.117.61.84/sts/index.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", ТНТ
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
+#EXTINF:-1 group-title="☺ RUSTV1", ТНТ
+http://tv.ttk.mx:9018
+#EXTINF:-1 group-title="☺ RUSTV1", Вопросы и ответы
+http://tv.ttk.mx:9038
+#EXTINF:-1 group-title="☺ RUSTV1",НТВ HD
+http://tv.ttk.mx:9127
+#EXTINF:-1 group-title="☺ RUSTV1",THT HD
+http://tv.ttk.mx:9128
+
 #EXTINF:-1 group-title="☺ КІНО", Советское кино
 http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 group-title="☺ КІНО", МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
+http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 group-title="☺ КІНО", МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
+http://185.121.1.163:8083/Mosfilm/index.m3u8
+#EXTINF:-1 group-title="☺ КІНО", МОСФИЛЬМ. ЗОЛОТАЯ КОЛЛЕКЦИЯ
+http://tv.ttk.mx:9169
 #EXTINF:-1 group-title="☺ КІНО", РЕТРО
-http://176.118.197.101/Retro/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", НОСТАЛЬГИЯ
-http://hls127.freeott.top:8080/Nostalgiya/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", ИЛЛЮЗИОН+
-http://158.101.222.193:88/georgia_play.php?id=illuzionplus
-#EXTINF:-1 group-title="☺ КІНО", НТВ-Хит
-http://cdn.ntv.ru/th_hit/tracks-v1a1/playlist.m3u8
-#EXTINF:-1 group-title="☺ КІНО", НТВ-Сериал
-http://cdn.ntv.ru/th_serial/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Любимое кино
-http://176.118.197.101/LubimoeKino/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Народ Всё Видит
-http://188.225.31.197/bpk-tv/000008614/tve/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", ТЕХ ЛЕТ ТВ
-http://46.53.208.4/live/9489.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Тик Ток
-https://fl1001.bozztv.com/ushba61/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", КОМЕДИЯ
-http://176.118.197.101/Komediya/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", KINEKO
-http://31.148.48.15/Kineko/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", КИНОХИТ
-http://158.101.222.193:88/georgia_play.php?id=kinohit
-#EXTINF:-1 group-title="☺ КІНО", КИНОКОМЕДИЯ
-http://158.101.222.193:88/georgia_play.php?id=kinokomediya
-#EXTINF:-1 group-title="☺ КІНО", КИНОМИКС
-http://158.101.222.193:88/georgia_play.php?id=kinomiks
-#EXTINF:-1 group-title="☺ КІНО", КИНОСЕМЬЯ
-http://158.101.222.193:88/georgia_play.php?id=kinosemya
-#EXTINF:-1 group-title="☺ КІНО", КИНОСЕРИЯ
-http://158.101.222.193:88/georgia_play.php?id=kinoseria
-#EXTINF:-1 group-title="☺ КІНО", КИНОСВИДАНИЕ
-http://158.101.222.193:88/georgia_play.php?id=kinosvidanie
-#EXTINF:-1 group-title="☺ КІНО", ИЛЛЮЗИОН+
-http://185.46.16.239:8000/Illyuzion+
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Классика 
-https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Любовь 
-https://stream.smotrim.ru/hls/fasttv01/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Мужское 
-https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Праздник 
-https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Детское
-https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим 100% Факты
-https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Смотрим Честный детектив 
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", KINOSVIDANIE
-http://5.188.159.128:8070/kinosvidanie/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", KINOSWEET HD
-http://193.27.209.122/kinosweet/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", KINOWOOD
-http://193.27.209.122/kinowood/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", HOLLYWOOD
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", BOLLYWOOD
+http://tv.ttk.mx:9032
+#EXTINF:-1 group-title="☺ КІНО", Ностальгия
+http://tv.ttk.mx:9195
+#EXTINF:-1 group-title="☺ КІНО", Индийское кино
 http://31.43.48.248:7000/ch61/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", 4EVER CINEMA
-http://31.43.48.248:7000/ch42/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", 4EVER DRAMA
-http://31.43.48.248:7000/ch49/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", BOLT
-http://31.43.48.248:7000/ch53/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Е ФІЛЬМ
-http://31.43.48.248:7000/ch54/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", STAR
-http://31.43.48.248:7000/ch56/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", FILMUA DRAMA
-http://31.43.48.248:7000/ch59/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", КІНО
-http://31.43.48.248:7000/ch58/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", PROKINO
-http://31.43.48.248:7000/ch145/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", FILMBOX ARTHOUSE
-http://31.43.48.248:7000/ch63/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", FILMBOX
-http://31.43.48.248:7000/ch64/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", FLIXSNIP
-http://31.43.48.248:7000/ch158/video.m3u8
-#EXTINF:-1 group-title="☺ КІНО", MYTV
-http://hls127.freeott.top:8080/MyTV/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", MYTV 2
-http://hls127.freeott.top:8080/MyTV2/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", MYTV 3
-http://hls127.freeott.top:8080/MyTV3/mono.m3u8
-#EXTINF:-1 group-title="☺ КІНО", ЗОВ ТВ
-https://live20.bozztv.com/giatv/giatv-tvzovlivestream/tvzovlivestream/chunks.m3u8
-#EXTINF:-1 group-title="☺ КІНО", ЗОВ ТВ Black
-https://live20.bozztv.com/giatv/giatv-tvzovBlackstream/tvzovBlackstream/chunks.m3u8
-#EXTINF:-1 group-title="☺ КІНО", ЗОВ ТВ RED
-https://live20.bozztv.com/giatv/giatv-tvzov%20RED/tvzov%20RED/chunks.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем — Киноазия
-https://cityeden.catcast.tv/content/34393/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем — КиноКомедия
-https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем КиноАрт
-https://cityeden.catcast.tv/content/38398/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем - КиноДетектив
-https://cityeden.catcast.tv/content/41327/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем КиноДок
-https://cityeden.catcast.tv/content/38354/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем КиноДрама
-https://cityeden.catcast.tv/content/45269/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем - КиноКлассика
-https://cityeden.catcast.tv/content/34185/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем - КиноКомедия
-https://cityeden.catcast.tv/content/41331/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем - КиноМистика
-https://cityeden.catcast.tv/content/40783/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем КиноФантастика
-https://cityeden.catcast.tv/content/45268/index.m3u8
-EXTINF:-1 group-title="☺ КІНО", Сити Эдем - КиноЭкшен
-https://cityeden.catcast.tv/content/41333/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем Классическая Музыка
-https://cityeden.catcast.tv/content/47400/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем МедЗдрав
-https://cityeden.catcast.tv/content/47519/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем Рецепты Гурмана
-https://cityeden.catcast.tv/content/47516/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем Сиртаки ТВ
-https://cityeden.catcast.tv/content/46421/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Сити Эдем ТелеНовелла
-https://cityeden.catcast.tv/content/46209/index.m3u8
-#EXTINF:-1 group-title="☺ КІНО", Viasat Kino Comedy
-http://ukr.ukrainske.tv/493/tvainua/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ",MM Микромир HD
-http://178.63.98.119:8000/play/a024/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ",MM Макромир HD
-http://178.63.98.119:8000/play/a022/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ",MM Мегамир HD
-http://178.63.98.119:8000/play/a023/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Загородная жизнь
-http://185.57.68.33/40/mpegts
-#EXTINF:-1 group-title="☺ ХОББИ", Усадьба
-https://stream8.cinerama.uz/1427/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Просвещение
-https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Большая Азия
-https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Глазами туриста
-http://188.225.31.197/bpk-tv/000001414/tve/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Da Vinci
-http://cdn.kubteltv.workers.dev/?ID=261
-#EXTINF:-1 group-title="☺ ХОББИ", НАУКА
-http://178.134.1.158:8081/nauka/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", ИСТОРИЯ
-http://185.46.16.239:8000/Istoriya
-#EXTINF:-1 group-title="☺ ХОББИ", В мире животных HD
-https://stream8.cinerama.uz/1404/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Первый Космический HD
-https://stream8.cinerama.uz/1415/tracks-v1a1/mono.m3u8
-#EXTINF:- group-title="☺ ХОББИ", Инсайт TV HD
-https://stream8.cinerama.uz/1416/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Zooпарк
-https://stream8.cinerama.uz/1417/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", ТАЙНЫ ГАЛАКТИКИ
-http://188.225.31.197/bpk-tv/000000332/tve/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", ЖИВАЯ ПЛАНЕТА
-http://185.46.16.239:8000/Zhivaya_Planeta
-#EXTINF:-1 group-title="☺ ХОББИ", TRAVEL
-http://31.43.48.248:7000/ch167/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", Travel+Adventure HD 
-http://77.232.131.211/TravelAdventureHD/index.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", TRAVELXP
-http://31.43.48.248:7000/ch247/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", SEA TV
-http://31.43.48.248:7000/ch238/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", СВІТ НАВКОЛО
-http://31.43.48.248:7000/ch351/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", HISTORY
-http://31.43.48.248:7000/ch87/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", HISTORY 2
-http://31.43.48.248:7000/ch257/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", TRAVEL
-http://31.43.48.248:7000/ch100/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", КУС КУС
-http://31.43.48.248:7000/ch103/video.m3u8
-#EXTINF:-1 group-title="☺ ХОББИ", РИБАЛКА ?
-http://31.43.48.248:7000/ch88/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", В гостях у сказки
-https://stream8.cinerama.uz/1270/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", ПЛЮС ПЛЮС
-http://31.43.48.248:7000/ch66/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", ПІКСЕЛЬ
-http://31.43.48.248:7000/ch67/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", NIKI KIDS
-http://31.43.48.248:7000/ch71/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", TIJI
-http://31.43.48.248:7000/ch73/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", NIKI
-http://31.43.48.248:7000/ch72/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", GULI
-http://31.43.48.248:7000/ch74/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", LALE
-http://31.43.48.248:7000/ch77/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", DA VINCI
-http://31.43.48.248:7000/ch78/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", KINOKAZKA
-http://31.43.48.248:7000/ch79/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", CARTONITO
-http://31.43.48.248:7000/ch208/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", ПОВНИЙМУЛЬТ
-http://31.43.48.248:7000/ch342/video.m3u8
-#EXTINF:-1 group-title="☺ ДЕТСКИЕ", МУЛЬТ
-https://stream8.cinerama.uz/1246/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", MEGOGO MUSIC
-http://31.43.48.248:7000/ch261/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", M1
-http://31.43.48.248:7000/ch122/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", M2
-http://31.43.48.248:7000/ch123/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", МУЗВАР
-http://31.43.48.248:7000/ch131/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", 4EVER MUSIC
-http://31.43.48.248:7000/ch132/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", UA MUSIC
-http://31.43.48.248:7000/ch133/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", EU MUSIC
-http://31.43.48.248:7000/ch134/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", MCM TOP
-http://31.43.48.248:7000/ch137/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", CLASSIC MUSIC
-http://31.43.48.248:7000/ch139/video.m3u8
-#EXTINF:-1 group-title="☺ МУЗИКА", ШАНСОН
-http://37.186.70.39:40/play/86/index.m3u8 
-#EXTINF:-1 group-title="☺ МУЗИКА", ШАНСОН
-http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
-#EXTINF:-1 group-title="☺ 777", Анекдот ТВ
-http://188.225.31.197/bpk-tv/000001921/tve/index.m3u8
-#EXTINF:-1 group-title="☺ 777", ТВОЁ ТВ ЮМОР
-http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:-1 group-title="☺ 777", Gags network
-http://hls127.freeott.top:8080/Gagsnetwork/video.m3u8
-#EXTINF:-1 group-title="☺ 777", ТВОЁ ТВ
+#EXTINF:-1 group-title="☺ КИНО", СоюзМультфильм
+http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:-1 group-title="☺ КІНО", КИНОКОМЕДИЯ
+http://176.113.48.221:8986/113
+#EXTINF:-1 group-title="☺ КІНО", КОМЕДИЯ
+http://tv.ttk.mx:9050
+#EXTINF:-1 group-title="☺ КІНО", Russkiy detectiv
+http://tv.ttk.mx:9051
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Детское
+https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Кино и сериалы
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Кино и сериалы
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Классика
+https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Любовь
+https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Праздник
+https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Факты
+https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Честный детектив
+http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Смотрим Честный детектив
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v3a1/mono.m3u8
+#EXTINF:-1 group-title="☺ КІНО", Твоё ТВ HD
 http://tvoetv.space:8080/tvoetv/index.m3u8
-#EXTINF:-1 group-title="☺ 777", Игры разумов
-http://37.186.70.39:40/play/106/index.m3u8 
-#EXTINF:-1 group-title="☺ 777", ВОПРОСЫ И ОТВЕТЫ
-https://stream8.cinerama.uz/1429/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ 777", ЕРАЛАШ
-http://fl1001.bozztv.com/ushba8/tracks-v1a1/mono.m3u8
-#EXTINF:-1 group-title="☺ 777", КВН ТВ
-http://158.101.222.193:88/georgia_play.php?id=kvntv
-#EXTINF:-1 group-title="☺ 777", Тайны Чапман
-http://37.186.70.39:40/play/30/index.m3u8 
-#EXTINF:-1 group-title="☺ 777", KVARTAL
-http://31.43.48.248:7000/ch65/video.m3u8
-#EXTINF:-1 group-title="☺ 777", ЖД
-http://31.43.48.248:7000/ch348/video.m3u8
-#EXTINF:-1 group-title="☺ 777", СОВЕРШЕННО СЕКРЕТНО
-http://hls127.freeott.top:8080/Sovershenno_Sekretno/mono.m3u8
-#EXTINF:-1 group-title="☺ 777", Невигадані Історії
-http://stream.mcquack.net/159/index.m3u8
-#EXTINF:-1 group-title="☺ 777", Машина Часу
-http://stream.mcquack.net/140/index.m3u8
-#EXTINF:-1 group-title="☺ 777", Знаєм 24
-http://stream.mcquack.net/145/index.m3u8
-#EXTINF:-1 group-title="☺ 777", Вікторина
-http://stream.mcquack.net/146/index.m3u8
-
-#EXTINF:-1 group-title="☺ 777", TINTO BRASS Т
-http://streamer.enchart.one/42/c34bcdb0a22bdd610d3ce4c983a32d9ea19b3795/3184/stream.m3u8
-#EXTINF:-1 group-title="☺ 777", P Classic
-http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
-
-#EXTINF:-1 group-title="Hetzner Online AG",.Red
-http://5.9.11.197:57419/chu-97/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",.Sci-fi
-http://5.9.11.197:57419/chu-99/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Amedia 1
-http://5.9.11.197:57419/chu-109/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Amedia 1 HD
-http://5.9.11.197:57419/chu-401/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Amedia 2 HD
-http://5.9.11.197:57419/chu-402/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Amedia Hit HD
-http://5.9.11.197:57419/chu-87/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Amedia Premium
-http://5.9.11.197:57419/chu-88/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Cinema
-http://5.9.11.197:57419/chu-89/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Ultra HD Cinema 4K
-http://5.9.11.197:57419/chu-387/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Fan HD
-http://5.9.11.197:57419/chu-404/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",FilmBox
-http://5.9.11.197:57419/chu-90/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Filmbox Arthouse
-http://5.9.11.197:57419/chu-91/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Fox
-http://5.9.11.197:57419/chu-92/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",PARAMOUNT COMEDY
-http://5.9.11.197:57419/chu-406/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Start Air HD
-http://5.9.11.197:57419/chu-1641/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",TV XXI
-http://5.9.11.197:57419/chu-100/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",TV1000
-http://5.9.11.197:57419/chu-103/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",TV1000 Action HD
-http://5.9.11.197:57419/chu-409/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",TV1000 HD
-http://5.9.11.197:57419/chu-410/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",TV1000 кино
-http://5.9.11.197:57419/chu-102/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",VIP Comedy
-http://5.9.11.197:57419/chu-104/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",VIP Megahit
-http://5.9.11.197:57419/chu-105/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",VIP Premiere
-http://5.9.11.197:57419/chu-106/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",ViP Serial
-http://5.9.11.197:57419/chu-107/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Дом кино
-http://5.9.11.197:57419/chu-111/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Дом кино премиум
-http://5.9.11.197:57419/chu-112/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Еврокино
-http://5.9.11.197:57419/chu-113/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Иллюзион+
-http://5.9.11.197:57419/chu-114/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Индия
-http://5.9.11.197:57419/chu-108/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Калейдоскоп ТВ
-http://5.9.11.197:57419/chu-116/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Кино ТВ
-http://5.9.11.197:57419/chu-117/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Индийское кино
-http://5.9.11.197:57419/chu-115/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Кинокомедия
-http://5.9.11.197:57419/chu-119/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Киномикс HD
-http://5.9.11.197:57419/chu-120/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Киносемья
-http://5.9.11.197:57419/chu-123/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Кинохит
-http://5.9.11.197:57419/chu-118/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Мужское кино
-http://5.9.11.197:57419/chu-128/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Наше новое кино
-http://5.9.11.197:57419/chu-132/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Мир сериала
-http://5.9.11.197:57419/chu-127/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",НСТ
-http://5.9.11.197:57419/chu-131/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Бестселлер
-http://5.9.11.197:57419/chu-135/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Иллюзион
-http://5.9.11.197:57419/chu-138/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Роман
-http://5.9.11.197:57419/chu-136/mpegts
-#EXTINF:-1 group-title="Hetzner Online AG",Советское кино
-http://5.9.11.197:57419/chu-139/mpegts
+#EXTINF:-1 group group-title="☺ КІНО", Твоё ТВ HD Юмор
+http://tvoetv.space:8080/tvoetv_humor/video.m3u8
 
